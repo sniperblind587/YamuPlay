@@ -1,0 +1,9 @@
+wxPython>=4.2.1
+yandex-music>=3.2.2
+python-mpv>=1.0.7
+requests>=2.31.0
+mutagen>=1.47.0
+winrt-runtime>=3.0.0; sys_platform == "win32"
+winrt-Windows.Foundation>=3.0.0; sys_platform == "win32"
+winrt-Windows.Media>=3.0.0; sys_platform == "win32"
+winrt-Windows.Media.Playback>=3.0.0; sys_platform == "win32"

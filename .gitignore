@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+build/
+dist/
+logs/
+Downloads/
+*.log
+token.dat
+refresh.dat
+settings.json
+libmpv-2.dll
+*.rar
+*.zip
+*.7z
+_check_edits.py
